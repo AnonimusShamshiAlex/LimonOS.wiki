@@ -24,3 +24,9 @@ LimonOS is in very early, active development (started just a few days ago). It c
 ## 🔗 Links
 *   [GitHub Repository](https://github.com/AnonimusShamshiAlex/LimonOS)
 *   If you want to contribute or have questions, feel free to open an Issue!
+
+![alt](https://github.com/AnonimusShamshiAlex/LimonOS/raw/main/src/7.jpg)
+
+![alt](https://github.com/AnonimusShamshiAlex/LimonOS/raw/main/src/4.jpg)
+
+![alt](https://github.com/AnonimusShamshiAlex/LimonOS/raw/main/src/6.jpg)
