@@ -1,4 +1,4 @@
-**Title: LimonOS: I Built a 64-bit Monolithic Kernel from Scratch with My Own Network Stack and TLS 1.3**
+**LimonOS: I Built a 64-bit Monolithic Kernel from Scratch with My Own Network Stack and TLS 1.3**
 
 **Disclaimer first:**
 LimonOS is **NOT Linux**. It is **NOT Unix**. It is **NOT another distro**, not a fork, and not a build based on Ubuntu/Arch. There isn't a single line of someone else's OS code in here. It is a pure-bred monolithic kernel written from absolute scratch in C and Assembly for x86_64. 
